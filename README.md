@@ -4,7 +4,7 @@
 
 <p>
   <strong>Ph.D. Student in Computer Science, Shanghai Jiao Tong University (SJTU)</strong><br>
-  <sub>Research Interests: Generative Models · Controllable Visual Generation · Vector Graphics · Physics-Grounded Video Synthesis</sub>
+  <sub>Research Interests: Generative Models · World Models · Controllable Visual Generation · Vector Graphics · Physics-Grounded Video Synthesis</sub>
 </p>
 
 <p>
@@ -21,6 +21,7 @@
 
 ## News
 
+- **[2026-12]** Released **[CoCode-World](https://github.com/IApple233/CoCode-World)** training & evaluation code, step-4000 weights, and 5,000-clip dataset!
 - **[2026]** 🎉 **[PhysAgent](https://github.com/IApple233/PhysAgent)** has been accepted to **AAAI 2027**!
 - **[2026]** 🎉 **[ControlSVG](https://github.com/IApple233/ControlSVG)** has been accepted to **NeurIPS 2026**! Code and weights are released.
 - **[2025-12]** Released **[InpaintDPO](https://github.com/IApple233/InpaintDPO)** paper, benchmark, and dataset.
@@ -71,6 +72,32 @@
         <a href="https://iapple233.github.io/PhysAgent/"><img src="assets/icons/page.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Project Page</a>
         &nbsp;·&nbsp;
         <a href="https://github.com/IApple233/PhysAgent"><img src="assets/icons/code.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Code</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="38%" align="center">
+      <a href="https://github.com/IApple233/CoCode-World">
+        <img src="assets/teasers/cocode_world.jpg" width="100%" alt="CoCode-World Teaser">
+      </a>
+    </td>
+    <td width="62%" valign="top">
+      <a href="https://github.com/IApple233/CoCode-World"><strong>CoCode-World: Shared 3D Proxy Representation for Multi-Player World Models</strong></a><br>
+      <strong>arXiv 2026</strong> (<code>arXiv:2611.15602</code>)<br>
+      <sub><strong>Qirui Li</strong>, Xin Zhang, Yabo Chen, Jinkun Hao, Paul L. Rosin, Yu-Kun Lai, Haibin Huang, Yin Chen, Ran Yi*, Chi Zhang*</sub>
+      <p>
+        Separates structural control from visual synthesis via a shared 3D proxy representation to generate synchronized, geometrically consistent two-player world videos.
+      </p>
+      <p>
+        <a href="https://arxiv.org/abs/2611.15602"><img src="assets/icons/paper.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Paper</a>
+        &nbsp;·&nbsp;
+        <a href="https://iapple233.github.io/CCW/"><img src="assets/icons/page.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Project Page</a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/IApple233/CoCode-World"><img src="assets/icons/code.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Code</a>
+        &nbsp;·&nbsp;
+        <a href="https://huggingface.co/iapple1/CoCode-World-Model"><img src="assets/icons/weights.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Weights</a>
+        &nbsp;·&nbsp;
+        <a href="https://huggingface.co/datasets/iapple1/CoCode-World-Data"><img src="assets/icons/dataset.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Dataset</a>
       </p>
     </td>
   </tr>
