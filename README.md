@@ -21,7 +21,7 @@
 
 ## News
 
-- **[2026-12]** Released **[CoCode-World](https://github.com/IApple233/CoCode-World)** training & evaluation code, step-4000 weights, and 5,000-clip dataset!
+- **[2026-12]** Released **[CoCode-World](https://github.com/IApple233/CoCode-World)** training & evaluation code, pretrained weights, and 5,000-clip dataset!
 - **[2026]** 🎉 **[PhysAgent](https://github.com/IApple233/PhysAgent)** has been accepted to **AAAI 2027**!
 - **[2026]** 🎉 **[ControlSVG](https://github.com/IApple233/ControlSVG)** has been accepted to **NeurIPS 2026**! Code and weights are released.
 - **[2025-12]** Released **[InpaintDPO](https://github.com/IApple233/InpaintDPO)** paper, benchmark, and dataset.
